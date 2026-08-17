@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background: #000000cd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+}
+.music-player{
+    background-color: lightblue;
+    width: 400px;
+    padding: 30px 20px;
+    text-align: center;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+}
+ .head i{
+    background-color: white;
+    padding: 16px;
+    border-radius: 50px;
+    font-size: 20px;
+    box-shadow: 1px 10px 10px  rgba(32, 30, 30, 0.119);
+}
+img{
+   width:220px ;
+   height: 220px;
+   background-color: white;
+   border-radius: 50%;
+   padding: 10px;
+}
+.music-player h1 {
+    font-size: 20px;
+    font-weight: 500;
+    color:#333;
+
+}
+.music-player p{
+    font-size: 15px;
+    color:#333;
+}
+ #progress{
+  -webkit-appearance:none;
+  width: 100%;
+  height: 7px;
+  background-color: rgb(37, 139, 173);
+  cursor: pointer;
+  margin: 10px 0;
+}
+#progress::-webkit-slider-thumb{
+    background-color: rgb(37, 139, 173);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 7px solid #fff;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2) ;
+}
+.control{
+    display: flex;
+    justify-content: center;
+    gap:40px;
+    margin-top: 20px;
+}
+.control div {
+    color:rgb(37, 139, 173);
+    cursor: pointer;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 40px;
+    background-color: white;
+    height: 40px;
+    font-size: 20px;
+   
+}
+.control div:nth-child(2){
+    transform: scale(1.5);
+    background-color: rgb(37, 139, 173);
+    color:white
+    
+   
+}
+

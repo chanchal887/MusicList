@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="main">
+   <div class="music-player">
+    <div class="head">
+        <i class="ri-arrow-left-s-line"></i>
+        <i class="ri-menu-2-line"></i>
+    </div>
+    <img src="https://i.pinimg.com/736x/63/c5/6f/63c56fc63e57c5b87acc84001ab74dc5.jpg" alt="">
+    <h2>ABHI NA JAO</h2>
+    <h5>kishor kumar</h5>
+
+    <audio controls id="song">
+        <source src="Abhi Na Jao Chhod Kar Hum Dono 128 Kbps.mp3"  >
+    </audio>
+    <input type="range" value="0" id="progress">
+
+    <div class="control">
+        <div>
+            <i class="ri-rewind-mini-fill" ></i>
+        </div>
+        <div > <i class="ri-play-fill" id="play" ></i>
+        </div>
+       <div><i class="ri-speed-mini-fill" ></i>
+    </div>
+        
+    </div>
+   </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
