@@ -8,7 +8,7 @@ song.addEventListener("loadedmetadata" ,function(){
 })
 
 function playpause (){
-    console.log(playbtn)
+   
     if(playbtn.classList.contains("ri-pause-fill")){
         song.pause()
         playbtn.classList.remove("ri-pause-fill")
